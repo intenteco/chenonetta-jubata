@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/chenonetta-jubata> a eco:WaterbirdSpecimen ;
+    dct:title "Australian Wood Duck" ;
+    dwc:scientificName "Chenonetta jubata" ;
+    dwc:vernacularName "Australian wood duck" ;
+    dwc:order "Anseriformes" ;
+    dwc:family "Anatidae" ;
+    eco:bodyPlan "wood_duck" ;
+    eco:bodyLengthM "0.48"^^xsd:decimal ;
+    eco:spanM "0.8"^^xsd:decimal ;
+    eco:adultMassKg "0.8"^^xsd:decimal ;
+    eco:groundContact "toe_or_web_y_0" ;
+    eco:buoyancySpecificGravity "0.62"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chenonetta-jubata#socket_foot_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chenonetta-jubata#socket_bill_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chenonetta-jubata#socket_jetty_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chenonetta-jubata#socket_gaze> .
