@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 262336,
-    "path": "\\\\?\\C:\\github\\eco-intent\\chenonetta-jubata\\dist\\chenonetta-jubata.10d",
+    "path": "\\/?/<workspace>/eco-intent/chenonetta-jubata/dist/chenonetta-jubata.10d",
     "sha256": "cfd5381239cfb9895d3d805a01e1e3fb6d7887df06831ea3d2eff31a6946fe04"
   },
   "textures": {

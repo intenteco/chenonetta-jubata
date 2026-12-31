@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/chenonetta-jubata"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/chenonetta-jubata"
 "@type": "HypermediaAssetManifest"
 name: "chenonetta-jubata"
 slug: "chenonetta-jubata"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:a50cc0702367a6eddd6859dcf3860badd47c22604a0bae6037c799d810733387"
   pre_upgrade_sha256: "a50cc0702367a6eddd6859dcf3860badd47c22604a0bae6037c799d810733387"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0732, 0.0, -0.2408]
+  aabb_max_m: [0.0732, 0.3355, 0.2782]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

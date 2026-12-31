@@ -3,7 +3,7 @@
   "name": "chenonetta-jubata",
   "domain": "biosphere",
   "work_packet": "TW-21",
-  "entity_iri": "https://ecopunk.org/entity/taxa/chenonetta-jubata",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/chenonetta-jubata",
   "entry_source": "source/chenonetta-jubata.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
