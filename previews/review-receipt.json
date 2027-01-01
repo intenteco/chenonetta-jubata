@@ -19,7 +19,7 @@
       0.16775000095367432,
       0.018705002963542938
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 27,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 16324,
     "vertex_count": 8290,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 262336,
-    "path": "\\/?/<workspace>/eco-intent/chenonetta-jubata/dist/chenonetta-jubata.10d",
-    "sha256": "cfd5381239cfb9895d3d805a01e1e3fb6d7887df06831ea3d2eff31a6946fe04"
+    "bytes": 2353152,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\chenonetta-jubata\\subd\\export\\chenonetta-jubata-pbr.10d",
+    "sha256": "881e88d6fd81170b3cf838ffdabebc21b63428e05a1b46ab47fa186f1a97c27e"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 137671,
+      "bytes": 4769061,
       "camera_distance_applied": 0.8961490988731384,
       "camera_distance_requested": 0.8961490988731384,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "c9a98d0e16965b5667ed3537b8a8a18f0b6c1b30463ef5e7fb3568bb9cbdbd85",
+      "sha256": "83668f65f8f6320dd6990a2a2ec84e40781e021535227f3ff2951a690bbf17c8",
       "width": 2048
     },
     {
-      "bytes": 148310,
+      "bytes": 4767901,
       "camera_distance_applied": 0.8961490988731384,
       "camera_distance_requested": 0.8961490988731384,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "60ef6bb316b884312b66f294648c12273406bbe28ee92e5b3e99c48e7c4d6893",
+      "sha256": "29e25bc5ca92f7227b44f124dcc02f5bbb6a0cf13a49f9c3030ae2c96a8a5f16",
       "width": 2048
     },
     {
-      "bytes": 128776,
+      "bytes": 4729289,
       "camera_distance_applied": 0.8961490988731384,
       "camera_distance_requested": 0.8961490988731384,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "a0d13b1120dfe1f1d2ef129d307d3763bddea24ceac7581d4c2a20c1d80f019a",
+      "sha256": "e74c79a784882edfa37929618abecf129c5e697dfc5e7261a81bd641ebcc2ccb",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-21",
-  "slug": "chenonetta-jubata",
-  "inspected_by_generator": false
+  ]
 }
