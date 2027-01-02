@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1379072,
-    "path": "\\\\?\\C:\\github\\eco-intent\\chenonetta-jubata\\dist\\chenonetta-jubata-pbr.10d",
+    "path": "chenonetta-jubata/dist/chenonetta-jubata-pbr.10d",
     "sha256": "75cc793261e0236057a4445bbc1210729e092d8ec2f2181da9a3c1737272a281"
   },
   "textures": {
     "asset_key": "outputs/chenonetta-jubata-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\chenonetta-jubata\\dist\\chenonetta-jubata.hmc",
+    "hmc_path": "chenonetta-jubata/dist/chenonetta-jubata.hmc",
     "hmc_sha256": "5b2a42c48bb99acb8c386853fa2d2d0c9a509cc96640e8ce8eb0a153df765afb",
     "requested": 2,
     "resident": 2
